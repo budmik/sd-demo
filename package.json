@@ -1,0 +1,27 @@
+{
+  "name": "sd-demo",
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "node --test test/security.test.ts",
+    "bbs": "node src/bbs.ts",
+    "bench": "node src/integration-benchmark.ts"
+  },
+  "dependencies": {
+    "@digitalbazaar/bbs-signatures": "^3.1.0",
+    "@sd-jwt/core": "^0.25.1"
+  },
+  "devDependencies": {
+    "@types/node": "^24.19.4",
+    "typescript": "^5.9.3"
+  },
+  "devEngines": {
+    "packageManager": {
+      "name": "pnpm",
+      "version": "12.25.1",
+      "onFail": "download"
+    }
+  },
+  "packageManager": "pnpm@12.25.1"
+}
